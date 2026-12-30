@@ -18,9 +18,10 @@ I build responsive websites and create clean, eye-catching designs.
 
 ## 🚀 Featured Projects
 
-- 🎓 [NAS Fee Management System](https://github.com/sarazia-debug/nas-fee-management-system) - A system to manage student fee records and payments.
-- 🏬 [Al Kuwait Tile & Sanitary Store Website](https://github.com/sarazia-debug/al-kuwait-store-website) - A business website showcasing tiles and sanitary products.
-- 🧾 [Al Kuwait Tile & Sanitary Store POS System](https://github.com/sarazia-debug/al-kuwait-pos-system) - A point of sale system to manage store sales and billing.
+- 🎓 [NAS LearnHub](https://github.com/sarazia-debug/nas-learnhub) - Learning platform with admin, teacher and student portals.
+- 📚 [LearnEasy Course Platform](https://github.com/sarazia-debug/learneasy-course-platform) - Online courses with enrollment, admin panel and FAQ chatbot.
+- 🔐 [Al Kuwait Login and Inventory](https://github.com/sarazia-debug/al-kuwait-login-inventory) - Secure login with product management.
+- 🧾 [Al Kuwait POS System](https://github.com/sarazia-debug/al-kuwait-pos-system) - Stock, orders, billing and reports for a tile store.
 
 ## 📫 Contact
 - Email: sarazianastask@gmail.com
